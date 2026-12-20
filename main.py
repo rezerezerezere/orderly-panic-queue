@@ -12,6 +12,7 @@ def load_reply() -> str:
     assert len(reply) <= MAX_CHARS, f"reply over {MAX_CHARS} chars"
     assert "orderly queue" in reply, "the panic stays orderly"
     assert "houseplant" in reply, "the houseplant does the ignoring"
+    assert reply.count("panic") == 1, "one panic, queued once"
     return reply
 
 
